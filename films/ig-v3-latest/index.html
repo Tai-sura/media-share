@@ -39,13 +39,13 @@
 
   <video src="ig-v3-v14-narrated.mp4" controls playsinline preload="metadata"></video>
   <p class="sub" style="margin-top:10px">
-    <span class="tag ok">有旁白</span>
+    <span class="tag ok">旁白＋音效底</span>
     <span class="tag">1080×1920</span>
     <span class="tag">30 fps / 720 幀</span>
     <span class="tag">24.000 s</span>
-    <span class="tag">−14.1 LUFS</span>
-    <span class="tag">TP −2.0 dBFS</span>
-    <span class="tag">4,333,782 B</span>
+    <span class="tag">−14.0 LUFS</span>
+    <span class="tag">TP −2.5 dBFS</span>
+    <span class="tag">4,576,808 B</span>
   </p>
   <p class="sub">只有畫面、無聲的版本：<a href="ig-v3-v14-silent.mp4">ig-v3-v14-silent.mp4</a>（3,977,102 B）</p>
 
@@ -108,16 +108,17 @@
   <h2>混音（narrated-v3）</h2>
   <table>
     <tr><th>項目</th><th>實測</th></tr>
-    <tr><td>響度</td><td class="n">Integrated −14.1 LUFS、LRA 4.2 LU、True Peak −2.0 dBFS</td></tr>
-    <tr><td>音訊</td><td class="n">AAC 48 kHz 單聲道</td></tr>
+    <tr><td>響度</td><td class="n">Integrated −14.0 LUFS、LRA 3.9 LU、True Peak −2.5 dBFS</td></tr>
+    <tr><td>音訊</td><td class="n">AAC 48 kHz <b>立體聲</b>（194 kbps）</td></tr>
+    <tr><td>音效底</td><td><b>有</b>：<code>assets\sfx_3d_v2.wav</code>，旁白期間壓 −12 dB（120 ms look-ahead、30 ms attack／250 ms release），並按第 2 句新入點 2.550 重算 duck 窗口</td></tr>
     <tr><td>影像串流</td><td>與 v14 母片<b>完全相同</b>（<code>-c:v copy</code>，md5 <code>756aec33…</code>）</td></tr>
-    <tr><td>六句發聲起點</td><td class="n">0.895 / 2.562 / 6.607 / 11.011 / 16.007 / 19.912 s（草稿 0.900 / 2.550 / 6.600 / 11.000 / 16.000 / 19.900，差 ≤ 12 ms）</td></tr>
-    <tr><td>最後一句收</td><td class="n">21.036 s，之後 2.96 s 無旁白（S5 全程靜）</td></tr>
-    <tr><td>音樂底</td><td>無（v14 本身無音軌，未指定 bed）</td></tr>
+    <tr><td>六句發聲起點</td><td class="n">0.900 / 2.550 / 6.600 / 11.000 / 16.000 / 19.900 s（與 loudnorm master 互相關 lag 0 sample）</td></tr>
+    <tr><td>旁白比音效底</td><td class="n">六句窗口內旁白高 15–21 dB（實測 RMS）</td></tr>
+    <tr><td>空隙音量</td><td class="n">5.4–6.4 s −27.4 dB、14.4–15.8 s −36.0 dB、S5 22.0–23.8 s −29.8 dB（都聽到音效底，不是靜音）</td></tr>
   </table>
 
   <div class="note">
-    核對用資料：帶聲版 md5 <code>18B76EE57F9EAC668FBCE73D5C12F428</code>（4,333,782 B）；默片 v14 md5 <code>1C3DCBAF96A5DD2EB8FA13BD2ED3C491</code>（3,977,102 B）。v14 連續 render 兩次，兩份 md5 <b>完全相同</b>，畫面是確定性輸出。
+    核對用資料：帶聲版 md5 <code>27E51E0E3FE96E17EA7BCAF8A78B6301</code>（4,576,808 B）；默片 v14 md5 <code>1C3DCBAF96A5DD2EB8FA13BD2ED3C491</code>（3,977,102 B）。v14 連續 render 兩次，兩份 md5 <b>完全相同</b>，畫面是確定性輸出。
   </div>
 </main>
 </body>
