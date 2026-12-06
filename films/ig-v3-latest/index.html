@@ -1,74 +1,110 @@
 <!doctype html>
-<html lang="zh-Hant">
+<html lang="zh-Hant-HK">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>IG-V3 · 最新版（v13）手機預覽</title>
+<title>功 W = Fd cosθ｜IG Reels 預覽 v14</title>
 <style>
   :root { color-scheme: dark; }
-  body { margin:0; background:#0d1014; color:#e8ecf2;
-         font:16px/1.55 -apple-system,"PingFang HK","Noto Sans TC",system-ui,sans-serif; }
-  header { padding:16px 14px 10px; border-bottom:1px solid #1e2530; }
-  h1 { font-size:19px; margin:0 0 6px; }
-  .sub { color:#8b98a8; font-size:13px; }
-  main { padding:0 0 48px; }
-  section { padding:18px 14px 10px; border-bottom:1px solid #161c25; }
-  h2 { font-size:15.5px; margin:0 0 4px; color:#cfe0f5; }
-  .meta { color:#8b98a8; font-size:13px; margin:0 0 10px; }
-  video, img { display:block; width:100%; max-width:460px; height:auto;
-               border-radius:12px; background:#000; margin:0 auto; }
-  .note { color:#9fb0c4; font-size:13px; margin:10px 0 0; }
-  .warn { color:#f0b46a; }
-  .tag { display:inline-block; font-size:12px; padding:2px 8px; border-radius:999px;
-         background:#16202c; color:#7fd1c7; margin:0 6px 6px 0; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:#0f1113; color:#e9ecef; font:16px/1.65 -apple-system,"PingFang HK","Noto Sans HK","Microsoft JhengHei",sans-serif; }
+  main { max-width: 780px; margin: 0 auto; padding: 18px 14px 64px; }
+  h1 { font-size: 21px; margin: 6px 0 4px; line-height:1.35; }
+  h2 { font-size: 17px; margin: 30px 0 10px; padding-bottom:6px; border-bottom:1px solid #262b30; }
+  p.sub { color:#9aa3ab; font-size:13px; margin:0 0 16px; }
+  video { width:100%; height:auto; display:block; border-radius:12px; background:#000; }
+  .tag { display:inline-block; background:#1c2126; border:1px solid #2b3238; color:#9aa3ab; font-size:12px; padding:2px 8px; border-radius:99px; margin:0 6px 6px 0; }
+  .tag.ok { color:#7ee0a2; border-color:#28553a; background:#12251a; }
+  .tag.warn { color:#f0c674; border-color:#5a4720; background:#241d0f; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th,td { text-align:left; padding:7px 8px; border-bottom:1px solid #23282d; vertical-align:top; }
+  th { color:#9aa3ab; font-weight:600; font-size:13px; }
+  td.n { font-variant-numeric: tabular-nums; white-space:nowrap; }
+  figure { margin: 0 0 18px; }
+  figure img { width:100%; height:auto; display:block; border-radius:10px; background:#000; }
+  figcaption { font-size:13px; color:#9aa3ab; margin-top:6px; }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  @media (max-width:520px){ .grid2 { grid-template-columns:1fr; } }
+  code { background:#1c2126; padding:1px 5px; border-radius:4px; font-size:13px; }
   a { color:#7fb6ff; }
+  ul { padding-left: 20px; }
+  li { margin: 4px 0; }
+  .note { background:#161a1e; border-left:3px solid #3a7bd5; padding:10px 12px; border-radius:6px; font-size:14px; color:#c8d0d8; }
 </style>
 </head>
 <body>
-<header>
-  <h1>IG-V3 · v13 手機預覽</h1>
-  <div class="sub">1080×1920 · 30 fps · 720 幀 · 24.000 s · md5 92ED26DF… · 2026-12-06</div>
-</header>
 <main>
+  <h1>功 W = Fd cosθ — IG Reels 預覽</h1>
+  <p class="sub">版本 <b>v14</b>（默片）· 24.000 s · 1080×1920 · 30 fps · 720 幀</p>
 
-  <section>
-    <h2>① v13 ＋ 旁白（HostF，第 2 句新版）</h2>
-    <p class="meta"><span class="tag">試聽用粗混</span>未 loudnorm、未配樂</p>
-    <video controls playsinline preload="metadata" poster="s5-23.0.png" src="ig-v3-v13-hostf.mp4"></video>
-    <p class="note warn">第 2 句已改成「讀到凌晨三點，結果都係零分。」</p>
-  </section>
+  <video src="ig-v3-v14-silent.mp4" controls playsinline preload="metadata"></video>
+  <p class="sub" style="margin-top:10px">
+    <span class="tag">1080×1920</span>
+    <span class="tag">30 fps / 720 幀</span>
+    <span class="tag">24.000 s</span>
+    <span class="tag warn">無音軌（旁白混音進行中）</span>
+    <span class="tag">3,977,102 B</span>
+  </p>
 
-  <section>
-    <h2>② v13 原檔（無聲）</h2>
-    <p class="meta">3.80 MB · 0 音軌 · 兩次 render md5 相同</p>
-    <video controls playsinline preload="metadata" poster="s1-5.0.png" src="ig-v3-v13-silent.mp4"></video>
-  </section>
+  <h2>v14 改動（相對 v13）</h2>
+  <table>
+    <tr><th>項目</th><th>改成什麼</th></tr>
+    <tr><td>S3 的 d</td><td>箭頭改回<b>指向右</b>；tick 貼在自己方塊左緣，虛線向右伸 138 px，箭頭在右端</td></tr>
+    <tr><td>S3 整個三欄</td><td><b>置中</b>：三塊方塊 167–912，中心 539.5（畫面中心 540）</td></tr>
+    <tr><td>S1</td><td>加一本打開的書（桌面）＋一支筆；書離手臂 113 px、筆離手臂 27 px</td></tr>
+    <tr><td>S5 尾兩行</td><td>總結與 <code>W = F×d×cosθ</code> <b>水平置中</b>、基線下移到 1474／1552，基距 78</td></tr>
+    <tr><td>其他</td><td>S1／S2／S4／S5 內容與上一版逐像素 0 px 差異（除上列改動）</td></tr>
+  </table>
 
-  <section>
-    <h2>③ S1 加了書和筆</h2>
-    <p class="meta"><span class="tag">2.0 s 近鏡</span></p>
-    <img src="s1-2.0.png" alt="S1 close">
-    <p class="meta" style="margin-top:14px"><span class="tag">5.0 s 闊鏡</span></p>
-    <img src="s1-5.0.png" alt="S1 wide">
-    <p class="note">打開的書在枱面、手臂前方；筆在書右側。近鏡時筆被前臂遮住一部分，闊鏡清楚。</p>
-  </section>
+  <h2>S1 — 書和筆（5.0 s）</h2>
+  <figure>
+    <img src="s1-5.0.png" alt="S1 5.0 秒：桌面打開的書與筆">
+    <figcaption>打開的書平放桌面、筆在書右側；伏桌姿勢沒有被遮。</figcaption>
+  </figure>
 
-  <section>
-    <h2>④ S5 尾段兩行（已置中＋下移 60 px）</h2>
-    <p class="meta"><span class="tag">23.0 s</span>中心 x 540.5、字底 1552</p>
-    <img src="s5-23.0.png" alt="S5">
-  </section>
+  <h2>S3 — d 與三欄置中（13.3 s / 15.0 s）</h2>
+  <div class="grid2">
+    <figure><img src="s3-13.3.png" alt="S3 13.333 秒：滑行起點"><figcaption>13.333 s：滑行起點，第三格仍在淡入；60° 的 d 被夾在兩塊之間（左 5／右 4 px）</figcaption></figure>
+    <figure><img src="s3-15.0.png" alt="S3 15.0 秒：定位後"><figcaption>15.000 s：定位後；三個 d 全部在自己方塊左邊，箭頭全部指向右</figcaption></figure>
+  </div>
 
-  <section>
-    <h2>⑤ 全片每 1 秒一格</h2>
-    <img src="contact-1s.png" alt="contact sheet">
-  </section>
+  <h2>S4 — 0.6 s 秒後（18.0 s）</h2>
+  <figure><img src="s4-18.0.png" alt="S4 18.0 秒"><figcaption>18.0 s：CTA 之前的一幕。</figcaption></figure>
 
-  <section>
-    <h2>⑥ 旁白稿</h2>
-    <p class="note"><a href="narration-script.md">narration-script.md</a></p>
-  </section>
+  <h2>S5 — 頁尾兩行（23.0 s）</h2>
+  <figure>
+    <img src="s5-23.0.png" alt="S5 23.0 秒：總結兩行置中">
+    <figcaption>兩行總結已水平置中、下移；字底 1552，仍在 IG caption 帶之上。</figcaption>
+  </figure>
 
+  <h2>每 1 秒一格（24 格）</h2>
+  <figure>
+    <img src="contact-1s.png" alt="每 1 秒一格 contact sheet">
+    <figcaption>由 0 s 到 23 s，順序由左至右、由上至下。</figcaption>
+  </figure>
+
+  <h2>旁白稿（draft-v2，已錄好未混入）</h2>
+  <table>
+    <tr><th>#</th><th>入點</th><th>句子</th></tr>
+    <tr><td>1</td><td class="n">0.900</td><td>很努力，冇成果。</td></tr>
+    <tr><td>2</td><td class="n">2.550</td><td>讀到凌晨三點，結果都係零分。</td></tr>
+    <tr><td>3</td><td class="n">6.600</td><td>力一樣，方向唔同，成果就唔同。</td></tr>
+    <tr><td>4</td><td class="n">11.000</td><td>同樣努力，揀啱咗方向，成果差好遠。</td></tr>
+    <tr><td>5</td><td class="n">16.000</td><td>揀啱方向，堅持先有成果。</td></tr>
+    <tr><td>6</td><td class="n">19.900</td><td>留言 A 或 B。</td></tr>
+  </table>
+  <p class="sub" style="margin-top:10px">完整稿與時間碼核對：<a href="narration-script.md">narration-script.md</a></p>
+
+  <h2>仍未定案</h2>
+  <ul>
+    <li>畫面字幕仍是「份卷都係零分」，旁白第 2 句是「結果都係零分」——要不要改成一致（改畫面需重新 render）。</li>
+    <li>近鏡（2.0 s）時筆有一部分被前臂遮住。</li>
+    <li>SRT／字幕未加。</li>
+  </ul>
+
+  <div class="note">
+    核對用資料：整檔 md5 <code>1C3DCBAF96A5DD2EB8FA13BD2ED3C491</code>。連續 render 兩次的 md5 比對仍在跑，完成後會在此頁更新。
+  </div>
 </main>
 </body>
 </html>
